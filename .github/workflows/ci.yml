@@ -20,7 +20,7 @@ jobs:
         python-version: ["3.11", "3.12"]
     env:
       APP_NAME: ${{ vars.APP_NAME || 'GitHub Actions Demo' }}
-      APP_ENV: ci
+      APP_ENV: ${{ vars.APP_ENV || 'ci' }}
     steps:
       - name: Check out source
         uses: actions/checkout@v4

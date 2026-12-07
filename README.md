@@ -46,7 +46,7 @@ Open the repository's **Actions** tab. The push to `main` starts the CI workflow
 6. **Dependency (`needs`)**: `package` starts only after every matrix test succeeds.
 7. **Artifact**: the package job creates a ZIP and uploads it. Find it on the workflow run's summary page; artifacts are downloadable build outputs, not source-control files.
 
-To see CI catch a failure, change an expected value in `tests/test_app.py`, push the change on a branch, and open a pull request. Then restore the value and push again.
+To see CI catch a failure, change an expected value in `tests/test_app.py`, push the change on a branch, and open a pull request......git  Then restore the value and push again.
 
 ## Variables, contexts, and secrets
 
